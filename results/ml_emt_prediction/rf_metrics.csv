@@ -1,0 +1,5 @@
+metric,value
+R2,0.8299504104819224
+RMSE,4.71992623887546
+n_cells_used,50000.0
+n_genes_used,3000.0

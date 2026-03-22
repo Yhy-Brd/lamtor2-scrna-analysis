@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (IMPORTANT)
+data/
+*.h5ad
+*.loom
+*.mtx
+
+# Large outputs
+results/raw/
+*.pkl
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
